@@ -47,6 +47,8 @@ feature_row:
 - [PowerShell の歴史 ─ cmd から Windows PowerShell、そして PowerShell 7 へ](/powershell-history/)
 - [Windows PowerShell 5.1 と PowerShell 6.2 以降の違い](/windows-powershell-51-vs-pwsh-62/)
 - [EncodingProbe から見た .NET / PowerShell の文字コード環境差](/encoding-across-dotnet-powershell/)
+- [テキスト規格の文字エンコーディング規約（Unicode・CSV・XML・JSON・YAML）](/text-format-encoding-specs/)
+- [CSV・XML・JSON・YAML を扱うときの文字エンコーディング注意事項](/text-format-encoding-notes/)
 - [Avalonia UI のライセンス規定を解説します](/avaloniaui-license-guide/)
 
 [Guides 一覧を見る &raquo;](/guides/){: .btn .btn--light-outline}
