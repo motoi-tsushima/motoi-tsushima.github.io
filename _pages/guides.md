@@ -24,6 +24,10 @@ author_profile: true
 
 [EncodingProbe から見た .NET / PowerShell の文字コード環境差](/encoding-across-dotnet-powershell/)
 
+[テキスト規格の文字エンコーディング規約（Unicode・CSV・XML・JSON・YAML）](/text-format-encoding-specs/)
+
+[CSV・XML・JSON・YAML を扱うときの文字エンコーディング注意事項](/text-format-encoding-notes/)
+
 ## ライセンスとコスト
 
 [Avalonia UI のライセンス規定を解説します](/avaloniaui-license-guide/)
