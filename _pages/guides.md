@@ -18,6 +18,8 @@ author_profile: true
 
 [.NET Framework 4.8 と .NET 10 の違い](/dotnet-framework-48-vs-net10/)
 
+[.NET(Core) の LTS と STS の違いと、運用について](/dotnet-lts-sts_guides/)
+
 [PowerShell の歴史 ─ cmd から Windows PowerShell、そして PowerShell 7 へ](/powershell-history/)
 
 [Windows PowerShell 5.1 と PowerShell 6.2 以降の違い](/windows-powershell-51-vs-pwsh-62/)
