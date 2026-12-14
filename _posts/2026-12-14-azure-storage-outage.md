@@ -7,7 +7,13 @@ tags:
   - Azure
   - Azure Storage
   - 障害情報
+last_modified_at: 2026-12-14T19:00:00+09:00
 ---
+
+**【追記：12月14日 19時】** この障害は、日本時間12月14日13時30分に復旧しました。  
+復旧までの経緯は、[記事末尾の追記](#update-20261214)をご覧ください。  
+以下の本文は、障害が続いていた13時時点の内容のまま残しています。
+{: .notice--info}
 
 日本時間2026年12月14日午前2時30分ごろから、Microsoft Azure のストレージ基盤で大規模な障害が続いています。  
 原因はストレージ層の管理ソフトの不具合で、そこから仮想マシンやデータベースなど十数のサービスに影響が広がりました。  
@@ -185,7 +191,49 @@ Microsoft は、ストレージの冗長化方式ごとに、次のように案�
 同じクラウド事業者の同じソフトウェアが両方で動いていれば、同じ不具合で同時に止まり得るのです。
 
 根本原因は、Microsoft が調査中です。  
-事後レビュー（PIR：Post Incident Review）が公開されたら、この記事にも追記したいと思います。
+事後レビュー（PIR：Post Incident Review）が公開されたら、別記事で整理する予定です。
+
+## 追記：障害は復旧しました（12月14日 19時） {#update-20261214}
+
+Microsoft は、日本時間12月14日13時30分にこの障害を収束させたと発表しました。  
+公式の状況履歴では「Mitigated（緩和済み）」の扱いで、障害時間は約11時間10分でした。
+
+### 公式発表で確定・修正された点
+
+- **発生時刻:** 当初は「2時30分ごろ」とされていましたが、最終発表で「2時20分ごろ」（UTC 13日17:20ごろ）に修正されました。本文の2時30分は、当初発表に基づく記述です。
+- **影響範囲:** 障害が起きたのは、影響リージョン内の一部のストレージクラスタです。影響リージョンのストレージがすべて止まったわけではありません。
+- **原因:** Host Agent（RDAgent）のメモリ破損が一因とされています。引き金になった処理は止められましたが、どの変更がメモリ破損を招いたのかは調査中です。サイバー攻撃を示す証拠は、引き続き見つかっていません。
+- **残る影響:** 影響が残っている利用者には、Azure Service Health で個別に連絡するとしています。
+
+### 公式の時系列（日本時間）
+
+Microsoft の状況履歴に載っている時系列は次の通りです。  
+本文の時系列表（報道ベース）を、公式の記録で置き換えたものとして読んでください。
+
+| 日時 | 出来事 |
+| :---- | :---- |
+| 12月14日 2:20 | ストレージノードの障害が始まり、利用者への影響が発生 |
+| 12月14日 4:15 | Host Agent に関わる障害の仕組みを特定 |
+| 12月14日 4:20 | 配布作業を停止し、新たなサーバー障害の増加が止まる |
+| 12月14日 5:11 | サーバー全体を再起動せずに直す復旧手順を、数台のサーバーで検証。復旧ツールと権限の問題で自動化が遅れ、この時点で回復したのはスケールユニットの約7% |
+| 12月14日 8:46 | 復旧手順の展開を、影響を受けた基盤全体に広げる |
+| 12月14日 9:28 | 影響を受けたストレージノードの約97.8%が復旧 |
+| 12月14日 13:30 | 残りの基盤にも復旧手順を適用。依存サービスが回復し、障害の発生率が通常に戻ったことを確認 |
+
+### 影響を受けた組織の続報
+
+- **IndiGo:** 同社の欠航リストは、12月14日分で国内線293便に増えました。インドの民間航空省も、欠航がこの障害によるものだとしています。
+- **日本国内:** 影響を公表した国内の企業や官公庁は、追記時点でも確認できていません。
+
+### 今後の予定
+
+Microsoft は、完全復旧から72時間以内に、暫定の事後レビュー（PIR）を公開するとしています。  
+日本時間では、12月17日13時30分ごろが期限の目安です。  
+暫定版には経緯、影響、復旧措置、初期調査の結果が入り、再発防止策を含む最終版はその後に公開される予定です。
+
+原因と復旧の経緯は、PIR の公開後に別記事で整理します。
+
+出典: [Azure の状況履歴（英語）](https://azure.status.microsoft/en-us/status/history/)、[ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/14/2000004007/)、[日本経済新聞](https://www.nikkei.com/article/DGXZQOUC142RK0U6A211C2000000/)、[ShiftDelete.Net](https://shiftdelete.net/en/azure-storage-outage-indigo-flights-cancelled)
 
 ## 参考リンク
 
@@ -193,9 +241,12 @@ Microsoft は、ストレージの冗長化方式ごとに、次のように案�
 
 - [Azure の状況（日本語）](https://azure.status.microsoft/ja-jp/status)
 - [Azure status（英語）](https://azure.status.microsoft/en-us/status)
+- [Azure status history（英語）](https://azure.status.microsoft/en-us/status/history/)
 
 ### 国内報道
 
+- [ITmedia NEWS「Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中」](https://www.itmedia.co.jp/news/article/2612/14/2000004007/)（追記で参照）
+- [日本経済新聞「Microsoftクラウド基盤「Azure」で一時障害 データ読み書きできず」](https://www.nikkei.com/article/DGXZQOUC142RK0U6A211C2000000/)（追記で参照）
 - [ASCII.jp「Microsoft Azureで障害、原因調査と復旧作業続く」](https://ascii.jp/elem/000/004/460/4460521/)
 - [テクノエッジ「Azure Storageが世界の複数リージョンで障害、日本リージョンにも影響」](https://www.techno-edge.net/article/2026/12/14/5990.html)
 - [CNET Japan「Microsoft Azureで世界規模の障害、日本にも影響」（Yahoo!ニュース）](https://news.yahoo.co.jp/articles/1a1eba4e3d3343e69fd0f7dfdd88ebdc8ae4cb24)
@@ -206,6 +257,7 @@ Microsoft は、ストレージの冗長化方式ごとに、次のように案�
 
 ### 海外報道
 
+- [ShiftDelete.Net「Azure Storage Outage Eases After 11 Hours; IndiGo Cancels 293 Flights」](https://shiftdelete.net/en/azure-storage-outage-indigo-flights-cancelled)（追記で参照）
 - [Neowin「Major Microsoft Azure outage takes down services worldwide」](https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/)
 - [Cybersecurity News「Microsoft Azure Services Outage Disrupts Virtual Machines and Databases」](https://cybersecuritynews.com/microsoft-azure-services-outage/)
 - [ANI「Microsoft Azure outage disrupts cloud services across multiple regions」](https://www.aninews.in/news/business/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored20261214081010/)
