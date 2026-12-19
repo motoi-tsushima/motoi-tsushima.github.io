@@ -402,3 +402,6 @@ Microsoft は、管理センターとは別に [Microsoft 365 の状態ページ
 - [Office 365 for IT Pros：The Great Exchange Online Outage of November 2026](https://office365itpros.com/2026/11/16/exchange-online-outage-nov26/)
 - [The TechBag：最終版 PIR と暫定版の比較](https://www.thetechbag.com/blog/microsoft-365-final-report-teams-traffic-newer-servers)
 - [Azure Storage 大規模障害（2026年12月14日）の原因と復旧の経緯——暫定事後レビュー（PIR）を読む](/クラウド/障害情報/2026/12/18/azure-storage-outage-preliminary-pir.html)
+
+
+
