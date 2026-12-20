@@ -57,9 +57,10 @@ feature_row:
 ## 新着のお知らせ
 
 <ul>
-{% for post in site.posts limit:3 %}
+{% for post in site.posts limit:8 %}
   <li>{{ post.date | date: "%Y/%m/%d" }}&nbsp;<a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
 {% endfor %}
 </ul>
+
 
 [お知らせ一覧を見る &raquo;](/blog/){: .btn .btn--light-outline}

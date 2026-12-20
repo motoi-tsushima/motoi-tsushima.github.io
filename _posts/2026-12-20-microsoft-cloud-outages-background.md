@@ -8,7 +8,7 @@ tags:
   - Exchange Online
   - Azure
   - Azure Storage
-  - 障害
+  - 障害情報
   - PIR
 ---
 

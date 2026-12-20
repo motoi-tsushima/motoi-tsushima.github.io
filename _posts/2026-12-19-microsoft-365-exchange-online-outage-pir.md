@@ -6,7 +6,7 @@ categories:
 tags:
   - Microsoft 365
   - Exchange Online
-  - 障害
+  - 障害情報
   - PIR
 ---
 
