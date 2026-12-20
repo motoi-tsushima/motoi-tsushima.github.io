@@ -4,11 +4,28 @@ layout: single
 classes: wide
 permalink: /avaloniaui-license-guide/
 author_profile: true
+last_modified_at: 2026-12-20
 ---
+
+<div class="notice--info" markdown="1">
+**2026年12月時点の情報に更新しました（2026年12月20日）**
+
+主な変更点
+
+- 料金体系の変更（月額プランの廃止、Enterprise は3シート込みの基本料金に）
+- DevTools MCP・Parcel MCP は Plus 以上で利用できる（旧版では Pro の特典と記載）
+- 個人 Pro の UI コンポーネントを使える範囲（公式の説明が二重になっている点）
+- 2026年12月10日の規定再編（Schedule 9 / 10 の統合、Schedule 15〜17 の新設）
+- 開発支援ツールの版の呼び名を、公式サイトに合わせて Community edition / Plus edition に変更
+
+旧版：2026年5月時点の情報（最終更新 2026年5月9日）
+</div>
 
 ## Avalonia UI 概要
 
-この記事のライセンス規定の内容は、2026年5月時点の情報を元に書かれています。ライセンス規定は変更されることがありますので、ご注意ください。（最終更新日：2026年5月9日）
+この記事のライセンス規定の内容は、2026年12月時点の情報を元に書かれています。ライセンス規定は変更されることがありますので、ご注意ください。（最終更新日：2026年12月20日）
+
+この記事は個人ブログによる非公式の解説です。契約の判断は、必ず公式の [法務ページ](https://avaloniaui.net/legal) と [価格ページ](https://avaloniaui.net/pricing) で確認してください。
 
 Avalonia UI は、.NET のクロスプラットフォームGUIフレームワークです。
 
@@ -20,11 +37,17 @@ Avalonia の基本的な解説は以下の記事に書きましたので、こ�
 
 Avalonia のライセンス規定は、わかりにくいので、この記事で詳しく解説しておきたいと思います。
 
-### Avaloniaライセンス規定は2026年4月に変更された
+### Avaloniaライセンス規定は2026年4月に再編され、その後も改定が続いている
 
 Avaloniaはオープンソース製品として10年のリリース実績を持ちますが、最近ライセンス規定の変更を行いました。
 
 2026年3月〜4月にかけて、Schedule 1系の旧 Accelerate ライセンスから、Schedule 8〜12 系の新ライセンス体系に再編され、2026年4月7日に、最新の Avalonia 12 がリリースされました。
+
+その後も改定は続き、4月の再編以降、2026年9月19日（Enterprise のみ）、10月29日、12月10日の3回、ライセンス規定が改定されています。
+
+12月10日の改定では、規定が再び再編されました。Plus と Pro の規定は、それぞれ個人用と組織用の2本に分かれていましたが、1本ずつ（Schedule 9 / 10）にまとめられました。
+
+また、個人ライセンシー・組織ライセンシー・CI/CD の共通規定（Schedule 15 / 16 / 17）が新設されています。
 
 特に重要な変更点として、無料と有料の範囲が変更されたので、最新のライセンス規定を良く理解しておく必要があります。今回の変更で、それまで無料で使用できていたユーザーの一部が有料枠に含まれる可能性があるので、無料枠と有料枠の違いを明確にしておく必要があります。
 
@@ -32,7 +55,13 @@ Avalonia の公式サイトは以下のリンクになります。
 
 [**Avalonia 公式サイト**](https://avaloniaui.net/)
 
-今後、ライセンス規定の変更が行われるかどうかわかりませんが、ライセンス規定の内容から考えてかなり堅実な方針になったので、今後変更の可能性は少ないと個人的には考えています。
+<del>今後、ライセンス規定の変更が行われるかどうかわかりませんが、ライセンス規定の内容から考えてかなり堅実な方針になったので、今後変更の可能性は少ないと個人的には考えています。</del>
+
+（2026年12月の訂正）上の予想は外れました。4月の再編以降も、ライセンス規定は3回改定されています。
+
+新しい規定には、AI エージェントに関する条項が次々に加わっています。私見ですが、AI コーディングの普及が背景にあるのかも知れません。
+
+ライセンス規定は今後も変更されると考えて、備えておいてください。
 
 ## 1. Avaloniaライセンスの解説
 
@@ -56,7 +85,7 @@ MITライセンスとは、プログラムを利用・再配布する場合、�
 
 Avalonia には、コンポーネント本体とは別に**開発支援ツール群**が提供されています。Avaloniaライセンス規定でわかりにくいのは、この開発支援ツール群のライセンスです。
 
-Avalonia 社が提供する有料の開発ツールおよびコンポーネント群は「Avalonia Accelerate」と総称されます。
+Avalonia 社が提供する有料の開発ツールおよびコンポーネント群は、以前は「Avalonia Accelerate」と総称されていました。Accelerate の新規受付は終了しており、現在は Plus・Pro・Enterprise のプランで提供されています。
 
 開発支援ツール群は以下の四つに分類できます。
 
@@ -88,15 +117,21 @@ Avalonia Components（Pro 以上の有料プランで利用できる premium UI 
 - **On Screen Keyboard**(仮想キーボード)
 - **Markdown Viewer**(Markdown レンダラー)
 - **TreeDataGrid**(高機能データグリッド)
-- **RichTextEditor**(近日公開)
+- **RichTextEditor**(リッチテキストエディター)
+- **PDF Viewer**(PDF ビューアー)
+- **Charts**(70 種類以上のチャート)
 
 となります。
+
+このほか、Plus 以上のプランでは **Hot Reload** が使えます。
+
+AI 関連のツールとしては、Plus 以上で使える **DevTools MCP**・**Parcel MCP**（手元のマシンで動作する MCP サーバー）と、Avalonia 社が運営する無料の **Build MCP** があります。Build MCP は、AI エージェントが Avalonia のドキュメントを参照するための MCP サーバーで、DevTools MCP・Parcel MCP とは別物です。
 
 ### 1-3. 開発ライセンス契約の種類
 
 ライセンス規定は、Avalonia法的文書センター([avaloniaui.net/legal](https://avaloniaui.net/legal/))に掲載されています。
 
-Avalonia のライセンスは合計 9 つの Schedule（附則） に分かれており、一見複雑に見えますが、3 つの軸の組み合わせで決まっています。
+Avalonia のライセンスは多くの Schedule（附則） に分かれており、一見複雑に見えますが、3 つの軸の組み合わせで決まっています。
 
 •	軸 1 - 機能レベル: Free → Community → Plus → Pro → Enterprise の順で、利用できる機能が拡大する
 
@@ -120,25 +155,31 @@ Plus と Pro には、それぞれ Individual 版と Organisation 版が存在�
 
 ### 1-4. 開発支援製品の種類
 
-ライセンス契約の種類と別に、もう一つ、製品の種類を理解しておく必要があります。
+ライセンス契約の種類と別に、もう一つ、開発支援ツールの「版（edition）」の種類を理解しておく必要があります。
 
-製品の種類は Essentials と Complete の二つです。
+公式サイトの製品ページでは、四つのツール（Avalonia for Visual Studio・Avalonia for Code・DevTools・Parcel）のいずれについても、無料版を **Community edition**、有料版を **Plus edition** と呼んでいます。
 
-#### (1) Essentials
+（この記事の旧版では、無料版を「Essentials」、有料版を「Complete」と呼んでいましたが、公式サイトの呼び名に合わせて改めました）
 
-原則として商用利用が不可ですが、無料で使用できるライセンス製品です。
+#### (1) Community edition
 
-但し、例外規定([Schedule 12](https://avaloniaui.net/legal/12))として **Avalonia for Code** (VS Code 拡張) だけは、商用利用が可能で完全無料となります。
+無料で使用できる、機能限定版です。
 
-**Avalonia for Visual Studio** (Visual Studio 拡張)  と DevTools・Parcel は、商用利用が不可です。
+**Avalonia for Visual Studio** (Visual Studio 拡張) と DevTools・Parcel の Community edition は、非商用に限って無料で使えます。商用利用はできません。
 
-基本的な XAML 編集機能を提供しています。視覚的デザイン機能は提供されず、テキストでXAML編集しながら開発を行うことになります。
+但し、例外規定([Schedule 12](https://avaloniaui.net/legal/12))として **Avalonia for Code** (VS Code 拡張) の Community edition だけは、商用利用を含めて完全無料で、アカウントも不要です。
 
-#### (2) Complete
+基本的な XAML 編集機能を提供しています。Avalonia for Code の Community edition ではライブ XAML プレビューも使えますが、ツールボックスやアウトラインなどの機能は Plus edition だけです。
 
-有料で、商用利用が可能なライセンス製品です。例外規定はありません。
+なお、Avalonia for Code の Community edition は、規定（Schedule 12）の上では「**Essentials**」と呼ばれています。名前に「Community」と付きますが、Schedule 8 の Community ライセンス（個人・非商用）とは別物で、商用利用もできます。この点は、間違えないように注意してください。
 
-Essentials には無い「視覚的に UI をデザインできる数々の機能」や「モバイルアプリのデバッグ機能」、「パフォーマンス分析機能」など、より高度な機能が提供されています。
+#### (2) Plus edition
+
+有料で、商用利用が可能な版です。Plus・Pro・Enterprise の各プランに含まれます。
+
+（Avalonia for Code の有料版は、Schedule 12 では「Complete Tier」と呼ばれています）
+
+Community edition には無い「視覚的に UI をデザインできる数々の機能」や「モバイルアプリのデバッグ機能」、「パフォーマンス分析機能」など、より高度な機能が提供されています。
 
 ### 1-5. 機能レベルの解説
 
@@ -154,14 +195,13 @@ Avaloniaからオープンソースで無償提供されているソフトウェ
 
 利用できるツールは**制限**されますが、**商用利用も許されます**。
 
-Free 契約を定義すると、Avalonia 本体(MIT) + Avalonia for Code Essentials （VS Code 拡張のこと）の組み合わせのみで開発する行為が、Free 契約に該当します。
+Free 契約を定義すると、Avalonia 本体(MIT) + Avalonia for Code （VS Code 拡張）の Community edition（規定上の名前は Essentials）の組み合わせのみで開発する行為が、Free 契約に該当します。
 
 開発者用のAvaloniaユーザーアカウントを作成することなく、Avaloniaをダウンロードして開発した場合、このFree 契約をしていることになります。
 
-使用している開発支援ツール群のライセンス製品は、**Essentials** になります。
+使用できる開発支援ツールは、**Avalonia for Code (VS Code 拡張)** の **Community edition** だけです。
 
-使用できる開発支援ツール製品は、**Avalonia for Code (VS Code 拡張)** の Essentials 版になります。
-Essentials 版ではありますが、Avalonia for Code (VS Code 拡張) を使用して開発したアプリは、例外的に商用利用が可能となります。
+無料版ではありますが、Avalonia for Code (VS Code 拡張) を使用して開発したアプリは、例外的に商用利用が可能となります。
 
 #### (2) Community
 
@@ -169,17 +209,23 @@ Avaloniaから提供されているソフトウェアとツールを、**無料�
 
 基本的に**非商用に限って**利用が**許**されます。**商用利用は認められません**。
 
-Community 契約を定義すると、Avalonia 本体(MIT) + Visual Studio 拡張・DevTools・Parcel の Essentials も使うのに必要な無償ライセンスと言えます。
+Community 契約を定義すると、Avalonia 本体(MIT) + Visual Studio 拡張・DevTools・Parcel の Community edition も使うのに必要な無償ライセンスと言えます。
 
 開発者用のAvaloniaユーザーアカウントを無償で作成した場合、この Community 版の契約をしていることになります。
 
+Community 契約を結べるのは、18歳以上の個人だけです。組織が取得したり、費用を負担したり、利用を指示したりすることはできません。
+
 Avalonia の **開発支援ツール**(Visual Studio 拡張・DevTools・Parcel)は使用状況テレメトリを Avalonia 社へ送信しており、Community ではテレメトリの無効化ができない仕様です。
 
-テレメトリはPlusやProなど有料版では無効化できます。
+また、使い続けるにはインターネット接続が必要です（定期的な確認があります）。
 
-使用している開発支援ツール群のライセンス製品は、**Essentials** になります。
+有料プランでは、テレメトリを調整できます（価格ページの FAQ による）。
 
-使用できる開発支援ツール製品は、Avalonia for Code (VS Code 拡張) ・Avalonia for Visual Studio (Visual Studio 拡張) ・DevTools・Parcel  の各Essentials版です。
+注意が必要なのは、組織の機材での利用、組織のプロジェクトでの利用、組織ドメインのメールアドレスでの利用などが、組織のための利用とみなされる点です。これを覆すには、明白で説得力のある証拠が必要とされています。
+
+組織のための利用と判断された場合の賠償額は、Enterprise の基本料金に 100% を上乗せした額が基準とされています。価格ページの FAQ でも、Community は仕事には一切使えないと説明されています。
+
+使用できる開発支援ツールは、Avalonia for Code (VS Code 拡張) ・Avalonia for Visual Studio (Visual Studio 拡張) ・DevTools・Parcel  の各 **Community edition** です。
 
 [Schedule 8: Avalonia Community Licence](https://avaloniaui.net/legal/8)
 
@@ -189,17 +235,21 @@ Avaloniaから提供されているソフトウェアとツールを、**有料�
 
 **商用利用も許されます**。
 
-開発者用のAvaloniaユーザーアカウントを作成して、Plus版の登録をすると、この Plus 版の契約を選択できます。Plus 契約登録後に使用状況テレメトリは無効化されます。
+開発者用のAvaloniaユーザーアカウントを作成して、Plus版の登録をすると、この Plus 版の契約を選択できます。使用状況テレメトリは既定でオンですが、有料プランでは調整できます（価格ページの FAQ による）。
 
-有料契約で、価格は月17ドルのサブスクリプション契約となります。
+有料契約で、価格は個人（Individual）が年135ドル（約21,600円）、組織（Organisation）が1シートあたり年345ドル（約55,200円）のサブスクリプション契約となります（1ドル＝160円換算）。月額プランは廃止され、年払いのみです。
 
-使用している開発支援ツール群のライセンス製品は、Complete になります。
+使用できる開発支援ツールは、Avalonia for Code (VS Code 拡張) ・Avalonia for Visual Studio (Visual Studio 拡張) ・DevTools・Parcel  の各 **Plus edition** と、**Hot Reload** です。
 
-使用できる開発支援ツール製品は、Avalonia for Code (VS Code 拡張) ・Avalonia for Visual Studio (Visual Studio 拡張) ・DevTools・Parcel  の各Complete版です。
+また、**DevTools MCP**・**Parcel MCP** を用いたAIエージェントも利用できます。（2026年5月時点の旧版では Pro の特典として紹介していましたが、現在は Plus 以上で利用できます）
 
-[Schedule 9A: Avalonia Plus Licence (Individual)](https://avaloniaui.net/legal/9A)
+Plus の規定は、2026年12月10日に個人用（9A）と組織用（9B）が Schedule 9 に統合されました。個人・組織の区別は、Schedule 15 と Schedule 16 で定められています。
 
-[Schedule 9B: Avalonia Plus Licence (Organisation)](https://avaloniaui.net/legal/9B)
+[Schedule 9: Avalonia Plus Licence](https://avaloniaui.net/legal/9)
+
+[Schedule 15: Individual Licensees](https://avaloniaui.net/legal/15)
+
+[Schedule 16: Organisation Licensees](https://avaloniaui.net/legal/16)
 
 #### (4) Pro
 
@@ -207,13 +257,13 @@ Avaloniaから提供されているソフトウェアとツールを、**有料�
 
 **商用利用も許されます**。
 
-開発者用のAvaloniaユーザーアカウントを作成して、Pro版の登録をすると、この Pro 版の契約を選択できます。Pro 契約登録後に使用状況テレメトリは無効化されます。
+開発者用のAvaloniaユーザーアカウントを作成して、Pro版の登録をすると、この Pro 版の契約を選択できます。使用状況テレメトリは、Plus と同じく有料プランとして調整できます。
 
-有料契約で、価格は月49ドルのサブスクリプション契約となります。
+有料契約で、価格は個人（Individual）が年405ドル（約64,800円）、組織（Organisation）が1シートあたり年1,050ドル（約168,000円）のサブスクリプション契約となります。Plus と同じく、年払いのみです。
 
-使用している開発支援ツール群のライセンス製品は、Complete になり、プレミアム UI コンポーネントが利用できるようになります。
+使用できる開発支援ツールは Plus edition になり、プレミアム UI コンポーネントが利用できるようになります。
 
-使用できる開発支援ツール製品は、Avalonia for Code (VS Code 拡張) ・Avalonia for Visual Studio (Visual Studio 拡張) ・DevTools・Parcel  の各Complete版と、以下の**UI コンポーネント**です。
+使用できる開発支援ツール製品は、Plus で使えるもの（各 Plus edition・Hot Reload・DevTools MCP・Parcel MCP）の全てと、以下の**UI コンポーネント**です。
 
 - MediaPlayer(動画・音声プレイヤー)
 
@@ -223,17 +273,25 @@ Avaloniaから提供されているソフトウェアとツールを、**有料�
 
 - On Screen Keyboard(仮想キーボード)
 
-- RichTextEditor(近日公開)
+- RichTextEditor(リッチテキストエディター)
 
-**UI コンポーネントは、この Pro 版でしか利用できません**。
+- PDF Viewer(PDF ビューアー)
 
-また、**DevTools MCP Server**・**Parcel MCP Server** を用いたAIエージェントも利用できます。
+- Charts(70 種類以上のチャート)
 
-**Priority GitHub Responses** により、Avalonia の OSS リポジトリで Issue や Discussion を立てた際、Pro 以上のユーザーには優先的に対応されます。
+**UI コンポーネントは、Pro 以上のプランでしか利用できません**。
 
-[Schedule 10A: Avalonia Pro Licence (Individual)](https://avaloniaui.net/legal/10A)
+但し、個人（Individual）の Pro で UI コンポーネントを使える範囲には注意が必要です。この点は「1-6. 購入主体の解説」で説明します。
 
-[Schedule 10B: Avalonia Pro Licence (Organisation)](https://avaloniaui.net/legal/10B)
+**Priority GitHub Responses**（公開 GitHub での優先対応）については、公式の説明が二重になっています。価格ページの比較表では Enterprise だけの特典ですが、Pro の規定（Schedule 10）では、再現手順のあるバグ報告について Pro の顧客をベストエフォートで優先すると定めています（保証はされません）。
+
+Pro の規定も、2026年12月10日に個人用（10A）と組織用（10B）が Schedule 10 に統合されました。
+
+[Schedule 10: Avalonia Pro Licence](https://avaloniaui.net/legal/10)
+
+[Schedule 15: Individual Licensees](https://avaloniaui.net/legal/15)
+
+[Schedule 16: Organisation Licensees](https://avaloniaui.net/legal/16)
 
 #### (5) Enterprise
 
@@ -241,17 +299,27 @@ Avaloniaから提供されているソフトウェアとツールを、**企業�
 
 ビジネス用なので当然の事ながら、**商用利用も許されます**。
 
-有料契約ですが、価格とサービスの詳細はAvalonia社との相談で決まります。
+有料契約で、価格は年24,000ドル（約384万円）からです。この基本料金に3シート分が含まれ、4シート目以降は人数帯ごとの単価で追加します（1-7 の表の下の注記を参照）。
 
 Enterpriseが提供するサービスは、Proが提供するサービスに加えて、以下のサービスが付加されます。
 
 •    **1. ソースコードアクセス:** Avalonia 本体は MIT で公開されているが、Pro UI コンポーネントのソースは通常は非公開。Enterprise のみソースコードを閲覧・内部改変可能。デバッグ・トラブルシューティング目的に限定。
 
-•    **2. SLA 付き直接エンジニアリングサポート:** 1 営業日以内応答の SLA(2024 年実績は平均 11 時間で初回応答、16 時間で解決)。Avalonia フレームワークを構築している本人たちが直接対応。
+•    **2. 応答時間の目標がある直接エンジニアリングサポート:** 価格ページでは、通常は1営業日、重大な問題は8時間とされている（条件あり）。Avalonia フレームワークを構築している本人たちが直接対応。
 
 •    **3. プライベート issue tracker:** 公開 GitHub ではなく、専用のプライベートチケットシステムで質問・報告。秘匿情報も扱える。
 
 •    **4. Slack Connect 連携:** 自社 Slack ワークスペースから Avalonia エンジニアと直接コミュニケーション。チケット起票よりも即応的。
+
+•    **5. LTS（長期サポート）版:** LTS 版ごとに5年間のセキュリティ修正（条件あり）。
+
+•    **6. オフライン環境でのアクティベーション:** オフライン用のライセンスキーによるアクティベーション（条件あり）。
+
+•    **7. 知的財産補償:** 商用ツール・コントロールの知的財産補償（上限あり、条件あり）。
+
+いずれも条件が定められているので、詳しくは公式の規定を参照してください。
+
+[Schedule 11: Avalonia Enterprise Licence](https://avaloniaui.net/legal/11)
 
 Enterprise 契約を必要とする組織像は、
 
@@ -269,6 +337,8 @@ Individual(個人が自費購入)か Organisation(法人・組織が購入)か�
 
 Community は Individual のみですが、Plus と Pro には、それぞれ Individual と Organisation の二種類のライセンスがあります。また、Pro には Trial 版も存在します。
 
+なお、製品ページでは、Plus edition の30日無料試用も案内されています。
+
 Free に Individual と Organisation の区別はありません。
 
 Enterprise は法人組織専用の契約のため、Individual / Organisation の区別表示は設けられていません。
@@ -277,25 +347,55 @@ Enterprise は法人組織専用の契約のため、Individual / Organisation �
 
 自然人(natural person)である個人が自分自身のために自費購入する。法人、企業、パートナーシップ、団体は購入できない。
 
+費用は本人が自分で払うことが条件です。雇用主やクライアントなどが一部でも費用を払ったり、払い戻したりした場合は、個人ライセンスの権利は無効になります（[Schedule 15](https://avaloniaui.net/legal/15) §3.2）。購入時だけでなく、更新時も同じです。
+
+個人（Individual）のツールは、個人のプロジェクトだけでなく、勤務先の仕事やクライアントの仕事にも使えます（自費で払うことが条件です）。
+
+また、個人と組織のサブスクリプションは別の製品・別のアカウントで、途中で乗り換えることはできません（価格ページの FAQ による）。
+
 #### (2) Organisation (法人・組織が購入)
 
 法人・組織が従業員や契約者に提供する目的で購入する。Named User(指名ユーザー)単位で課金。
+
+#### 個人 Pro の UI コンポーネントは、公式の説明が二重になっている
+
+個人（Individual）の Pro で UI コンポーネントを使える範囲については、公式の規定（条文）と価格ページの FAQ で説明が異なっています。
+
+**条文（[Schedule 15](https://avaloniaui.net/legal/15) §4.3）**：UI コンポーネントを組み込んで使い、配布できるのは「Personal Project」だけです。雇用主やクライアントのための作業には、できあがったアプリを本人が所有していても使えません。
+
+「Personal Project」とは、本人がアプリの知的財産権を所有し、雇用主など組織の指示で行うものでも、組織のために行うものでも、組織に権利を譲るものでもないプロジェクトを指します。
+
+**価格ページの FAQ**：本人だけが開発者の個人プロジェクトとフリーランス案件なら、自由に使えます。チームのプロジェクトで使う場合は、貢献する開発者全員が組織（Organisation）の Pro ライセンスでカバーされている必要があります。
+
+整理すると、成果物の権利をクライアントに渡す受託案件については、条文では使えず、FAQ では使えると読めます。
+
+どちらが優先されるのかは、私には判断できません。受託案件で個人 Pro の UI コンポーネントを使う予定がある場合は、Avalonia 社に確認することをお勧めします。
 
 ### 1-7. ライセンス契約一覧
 
 Avalonia の法的文書センター([avaloniaui.net/legal](https://avaloniaui.net/legal/))に掲載されている Schedule の一覧を、理解しやすい順序で整理します。
 
+Plus と Pro の規定（Schedule 9 / 10）は個人・組織で共通です。個人には Schedule 15、組織には Schedule 16 の共通ルールが加わります。
+
 | **Schedule**                                     | **プラン**      | **購入主体**    | **料金**              | **特徴**                                                     |
 | ------------------------------------------------ | --------------- | --------------- | --------------------- | ------------------------------------------------------------ |
 | [(MIT)](https://avaloniaui.net/legal/13)         | Avalonia(本体)  | 全員            | 無料                  | MIT ライセンス、フレームワーク本体、商用 OK                  |
-| [Schedule 8](https://avaloniaui.net/legal/8)     | Community       | Individual のみ | 無料                  | 非商用限定、開発支援ツールの Essentials、テレメトリ必須      |
-| [Schedule 9A](https://avaloniaui.net/legal/9A)   | Plus            | Individual      | 月17ドル, 年135ドル   | 自費購入、開発支援ツール Complete、商用 OK                   |
-| [Schedule 9B](https://avaloniaui.net/legal/9B)   | Plus            | Organisation    | 年345ドル(seat課金)   | 法人購入、Named  User 単位                                   |
-| [Schedule 10A](https://avaloniaui.net/legal/10A) | Pro             | Individual      | 月49ドル, 年405ドル   | Plus Individual +  Pro UI コンポーネント                     |
-| [Schedule 10B](https://avaloniaui.net/legal/10B) | Pro             | Organisation    | 年1,050ドル(seat課金) | Plus Organisation  + Pro UI コンポーネント                   |
-| [Schedule 10C](https://avaloniaui.net/legal/10C) | Pro Trial       | (試用)          | 無料                  | Pro 機能の試用ライセンス、評価目的のみ                       |
-| [Schedule 11](https://avaloniaui.net/legal/11)   | Enterprise      | Organisation    | 年8,259ドル(seat課金) | Pro 全機能 + ソースコードアクセス + SLA 付き直接サポート + Slack Connect 連携 + プライベート issue tracker |
-| [Schedule 12](https://avaloniaui.net/legal/12)   | Code Essentials | 全員            | 無料                  | VS Code 拡張、商用 OK、アカウント不要、特殊扱い              |
+| [Schedule 8](https://avaloniaui.net/legal/8)     | Community       | Individual のみ（18歳以上） | 無料      | 非商用限定、開発支援ツールの Community edition、テレメトリ必須、インターネット接続必須 |
+| [Schedule 9](https://avaloniaui.net/legal/9) + [15](https://avaloniaui.net/legal/15) | Plus | Individual | 年135ドル（約21,600円） | 自費購入、開発支援ツールの Plus edition（Hot Reload を含む）、DevTools MCP / Parcel MCP、商用 OK |
+| [Schedule 9](https://avaloniaui.net/legal/9) + [16](https://avaloniaui.net/legal/16) | Plus | Organisation | 年345ドル（約55,200円、seat課金） | 法人購入、Named  User 単位                  |
+| [Schedule 10](https://avaloniaui.net/legal/10) + [15](https://avaloniaui.net/legal/15) | Pro | Individual | 年405ドル（約64,800円） | Plus Individual +  Pro UI コンポーネント（使える範囲に注意、1-6 を参照） |
+| [Schedule 10](https://avaloniaui.net/legal/10) + [16](https://avaloniaui.net/legal/16) | Pro | Organisation | 年1,050ドル（約168,000円、seat課金） | Plus Organisation  + Pro UI コンポーネント |
+| [Schedule 10C](https://avaloniaui.net/legal/10C) | Pro Trial       | (試用)          | 無料（30日）          | Pro 機能の試用ライセンス、評価目的のみ。期間終了後は試用版で作ったアプリも動かなくなる |
+| [Schedule 11](https://avaloniaui.net/legal/11)   | Enterprise      | Organisation    | 年24,000ドルから（約384万円から、3シート込み） | Pro 全機能 + ソースコードアクセス + 応答時間の目標がある直接サポート + LTS（5年） + オフラインキー + 知的財産補償 + Slack Connect 連携 + プライベート issue tracker（いずれも条件あり） |
+| [Schedule 12](https://avaloniaui.net/legal/12)   | Code Essentials | 全員            | 無料                  | VS Code 拡張の無料版（サイト上の名前は Community edition）、商用 OK、アカウント不要、特殊扱い |
+
+表の料金についての注記です。
+
+- 料金は年額・税別です。2026年12月時点で、個人・組織とも年払いのみです（月額プランは 2026年12月10日に新規申込を終了しました。既存の月額契約は 2027年11月が最後の更新月です）。
+- Enterprise の4シート目以降は、人数帯（4〜10、11〜25、26以上）ごとの単価で、人数が多いほど安くなります。帯ごとの単価は価格ページには載っておらず、Enterprise ページの計算ツールで確認する形です。
+- 円換算は 1ドル＝160円です。
+
+旧版（2026年5月時点）の表から大きく変わったのは、月額プランがなくなったことと、Enterprise が1シート単価から3シート込みの基本料金に変わったことです。
 
 ### 1-8. 機能レベル（契約）別の機能対応表
 
@@ -303,7 +403,7 @@ Avalonia の法的文書センター([avaloniaui.net/legal](https://avaloniaui.n
 
 列が契約機能レベル、行が提供される具体的な機能製品です。
 
-先に解説したように **Essentials**版は原則**無料**・商用利用**不可**（例外規定あり）の製品で、**Complete**版は**有料**・商用利用**可能**の製品です。
+先に解説したように、**Community edition** は**無料**で原則として商用利用**不可**（Avalonia for Code だけは例外）、**Plus edition** は**有料**で商用利用**可能**な版です。
 
 [Avalonia Pricing](https://avaloniaui.net/pricing) : 料金ページ
 
@@ -311,13 +411,32 @@ Avalonia の法的文書センター([avaloniaui.net/legal](https://avaloniaui.n
 | ------------------------------- | -------- | ------------- | -------- | -------- | -------------- |
 | Avalonia 本体(MIT)              | ✓        | ✓             | ✓        | ✓        | ✓              |
 | 商用利用                        | ✓        | 不可          | ✓        | ✓        | ✓              |
-| VS 拡張                         | —        | Essentials    | Complete | Complete | Complete       |
-| DevTools                        | —        | Essentials    | Complete | Complete | Complete       |
-| Parcel                          | —        | Essentials    | Complete | Complete | Complete       |
+| VS Code 拡張                    | Community edition | Community edition | Plus edition | Plus edition | Plus edition |
+| VS 拡張                         | —        | Community edition | Plus edition | Plus edition | Plus edition |
+| DevTools                        | —        | Community edition | Plus edition | Plus edition | Plus edition |
+| Parcel                          | —        | Community edition | Plus edition | Plus edition | Plus edition |
+| Hot Reload                      | —        | —             | ✓        | ✓        | ✓              |
+| DevTools MCP / Parcel MCP       | —        | —             | ✓        | ✓        | ✓              |
 | Pro UI コンポーネント           | —        | —             | —        | ✓        | ✓              |
-| Priority GitHub  Responses      | —        | —             | —        | ✓        | ✓              |
+| Priority GitHub  Responses      | —        | —             | —        | ※        | ✓              |
 | ソースコードアクセス(Pro  含む) | —        | —             | —        | —        | ✓              |
-| SLA 付きサポート                | —        | —             | —        | —        | ✓              |
+| 応答時間の目標があるサポート    | —        | —             | —        | —        | ✓              |
+| LTS（5年）                      | —        | —             | —        | —        | ✓              |
+
+※ Priority GitHub Responses（公開 GitHub での優先対応）は、価格ページの比較表では Enterprise だけにチェック印が付いています。一方、Pro の規定（[Schedule 10](https://avaloniaui.net/legal/10)）では、再現手順のあるバグ報告について Pro の顧客をベストエフォートで優先すると定めています（保証はされません）。公式の説明が二重になっているため、Pro の欄は「※」としました。
+
+この表から分かるように、Plus と Pro の主な違いは UI コンポーネントの有無です。Enterprise では、さらにソースコードアクセスやサポート、LTS が加わります。
+
+### 1-9. その他の変更（2026年12月）
+
+2026年12月までの改定では、ここまで解説した以外にも、次のような変更がありました。詳しくは、それぞれの公式の規定を参照してください。
+
+- **CI/CD ライセンス（[Schedule 17](https://avaloniaui.net/legal/17)）**：ビルドサーバーや CI/CD パイプラインで有料製品を使うには、顧客ポータルで発行する CI キーが必要になりました。費用は通常サブスクリプションに含まれ、追加料金はかかりません。但し、CI キーは開発者のライセンスの代わりにはならず、開発者は全員ライセンスが必要です。
+- **Build MCP（[Schedule 14](https://avaloniaui.net/legal/14)）**：AI エージェントが Avalonia のドキュメントを参照できる MCP サーバーです。無料で商用にも使えますが、送ったリクエストは Avalonia 社に保存・分析されることがあります。
+- **Enterprise（[Schedule 11](https://avaloniaui.net/legal/11) v2.0）**：LTS、ソースコードを改変した部分の権利、AI エージェントの作業の扱いなどが大きく改定されました。既存の契約者には、2026年12月10日以降の最初の更新から新しい条件が適用されます。
+- **基本約款（[Master Terms](https://avaloniaui.net/legal/master-agreement) v2.0）**：既存の Accelerate・Plus・Pro・Enterprise の契約者は、2026年12月10日以降の最初の更新時に、新しい規定への同意が必要です。
+
+これらの詳しい内容は、記事が長くなりすぎるので、ここでは扱いません。
 
 ## 2. 商用利用の定義
 
@@ -347,7 +466,7 @@ Avalonia の法的文書センター([avaloniaui.net/legal](https://avaloniaui.n
 
 •    チュートリアル、ブログ記事、講座などのコンテンツ作成
 
-•    業務時間外の個人的な技術検証
+•    業務と関係のない、個人の学習・検証（私物の機材と個人のアカウントで）
 
 #### 商用として Plus 以上が必要な活動
 
@@ -357,9 +476,11 @@ Avalonia の法的文書センター([avaloniaui.net/legal](https://avaloniaui.n
 
 •    受託・フリーランス案件での Avalonia 開発
 
-•    業務時間内に Avalonia の検証・PoC を行うこと
+•    業務のための Avalonia の PoC・検証（時間帯を問わない）
 
 •    広告収益等で直接収益化されるサービスの開発
+
+公式の線引きは時間帯ではなく、誰のための作業か、誰の機材・アカウントを使うかです。業務のための検証は、業務時間外でも Community では行えません。
 
 ## 3. 製品ページ
 
@@ -368,7 +489,7 @@ Avalonia の法的文書センター([avaloniaui.net/legal](https://avaloniaui.n
 | Avalonia 12 概要                                             | https://avaloniaui.net/avalonia       |
 | Avalonia for Code                                            | https://avaloniaui.net/vscode         |
 | Avalonia for  Visual Studio                                  | https://avaloniaui.net/visual-studio  |
-| Avalonia for VS  12.0 リリースノート(Complete機能の明記あり) | https://avaloniaui.net/whats-new/12-0 |
+| Avalonia for VS  12.0 リリースノート(有料版の機能の明記あり) | https://avaloniaui.net/whats-new/12-0 |
 | DevTools                                                     | https://avaloniaui.net/devtools       |
 | Parcel                                                       | https://avaloniaui.net/parcel         |
 
@@ -378,8 +499,11 @@ Avalonia の法的文書センター([avaloniaui.net/legal](https://avaloniaui.n
 | ------------------- | ----------------------------------------- |
 | Media Player        | https://avaloniaui.net/media-player       |
 | On Screen  Keyboard | https://avaloniaui.net/on-screen-keyboard |
-| Markdown Viewer     | https://avaloniaui.net/markdown-renderer  |
+| Markdown Viewer     | https://avaloniaui.net/markdown-viewer    |
 | Tree Data Grid      | https://avaloniaui.net/tree-data-grid     |
+| Rich Text Editor    | https://avaloniaui.net/rich-text-editor   |
+| PDF Viewer          | https://avaloniaui.net/pdf-viewer         |
+| Charts              | https://avaloniaui.net/charts             |
 
 ### 3-2. ポータル・コミュニティ
 
@@ -394,13 +518,13 @@ Avalonia の法的文書センター([avaloniaui.net/legal](https://avaloniaui.n
 
 最後に、簡単にライセンスの選択肢をガイドします。
 
-（日本円価格は、為替レート 1ドル＝155円 換算の金額です）
+（日本円価格は、為替レート 1ドル＝160円 換算の金額です）
 
 ### 4-1. 無償配布なら
 
 フリーソフトの配布など収益の発生しない非営利目的でのAvaloniaの利用ならば、Free と Community が選択できます。
 
-使用できる製品は Essentials版に限られます。
+使用できる開発支援ツールは、Community edition に限られます。
 
 ### 4-2. 個人開発（商用）なら
 
@@ -408,19 +532,25 @@ Avalonia の法的文書センター([avaloniaui.net/legal](https://avaloniaui.n
 
 個人でソフトウェア製品販売するならば、Plus か Pro の Individual 契約を選択することになります。
 
-[Schedule 9A: Avalonia Plus Licence (Individual)](https://avaloniaui.net/legal/9A)
+[Schedule 9: Avalonia Plus Licence](https://avaloniaui.net/legal/9)
+
+[Schedule 15: Individual Licensees](https://avaloniaui.net/legal/15)
 
 価格は、
 
-Plus Individual なら、月17ドル（2,635円）, 年135ドル（20,925円）のサブスクリプション
+Plus Individual なら、年135ドル（21,600円）のサブスクリプション
 
-Pro Individual なら、月49ドル（7,595円）, 年405ドル（62,775円）のサブスクリプションです。
+Pro Individual なら、年405ドル（64,800円）のサブスクリプションです。
 
-（Annual 契約なら 2 ヶ月分お得になります）
+（2026年12月時点で月額プランは廃止され、年払いのみです）
 
-Pro の購入前には 30 日無料の Trial 版で試用できます([Schedule 10C](https://avaloniaui.net/legal/10C))。
+個人（Individual）のツールは、受託案件や勤務先の仕事にも使えます。但し、Pro の UI コンポーネントを受託案件で使う場合は、公式の説明が二重になっています。「1-6. 購入主体の解説」を参照してください。
 
-もし、便利な開発支援ツールを使用することなく、Avalonia本体と**Avalonia for Code (VS Code 拡張)** の **Essentials** 版だけでアプリを開発し、販売するのならば Free契約（無料）でも商用利用が許されます。
+Pro の購入前には 30 日無料の Trial 版で試用できます([Schedule 10C](https://avaloniaui.net/legal/10C))。但し、試用期間が終わると、試用版で作ったアプリも動かなくなります。
+
+また、Avalonia for Visual Studio と Avalonia for Code の製品ページでは、Plus edition の30日無料試用も案内されています。
+
+もし、便利な開発支援ツールを使用することなく、Avalonia本体と**Avalonia for Code (VS Code 拡張)** の **Community edition**（規定上の名前は Essentials）だけでアプリを開発し、販売するのならば Free契約（無料）でも商用利用が許されます。
 
 この場合は、個人だけではなく、法人組織でも商用利用が許されます。
 
@@ -432,27 +562,31 @@ Pro の購入前には 30 日無料の Trial 版で試用できます([Schedule 
 
 法人でソフトウェア製品販売するならば、Plus か Pro の Organisation 契約かEnterprise契約を選択することになります。
 
-[Schedule 9B: Avalonia Plus Licence (Organisation)](https://avaloniaui.net/legal/9B)
+[Schedule 9: Avalonia Plus Licence](https://avaloniaui.net/legal/9)
 
-[Schedule 10B: Avalonia Pro Licence (Organisation)](https://avaloniaui.net/legal/10B)
+[Schedule 10: Avalonia Pro Licence](https://avaloniaui.net/legal/10)
+
+[Schedule 16: Organisation Licensees](https://avaloniaui.net/legal/16)
 
 [Schedule 11: Avalonia Enterprise Licence](https://avaloniaui.net/legal/11)
 
-価格は 1 シート(1 ユーザー)あたり 以下のようになります。実際の総額は契約 Named User 数を掛けた金額になります、
+Plus と Pro の価格は、1 シート(1 ユーザー)あたり以下のようになります。実際の総額は、契約する Named User 数を掛けた金額になります。
 
-Plus Organisation なら、年 345ドル/seat（53,475円/seat）のサブスクリプション
+Plus Organisation なら、年 345ドル/seat（55,200円/seat）のサブスクリプション
 
-Pro  Organisation なら、年 1,050ドル/seat（162,750円/seat）のサブスクリプション
+Pro  Organisation なら、年 1,050ドル/seat（168,000円/seat）のサブスクリプションです。
 
-Enterprise なら、年 8,259ドル/seat（1,280,145円/seat）のサブスクリプションとなります。
+Enterprise は1シート単位ではなく、年 24,000ドル（約384万円）からの基本料金に3シート分が含まれます。4シート目以降は、人数帯（4〜10、11〜25、26以上）ごとの単価で追加します。
 
 [Avalonia Pricing](https://avaloniaui.net/pricing)
 
-例として、5 人の開発者で Pro Organisation を契約する場合、年 1,050 ドル × 5 = **5,250 ドル(約 81 万円)** となります。
+例として、5 人の開発者で Pro Organisation を契約する場合、年 1,050 ドル × 5 = **5,250 ドル(約 84 万円)** となります。
 
 ### 4-4. 受託開発（事業用）なら
 
-営利企業の事業用（社内業務用を含む）ソフトウェアの委託先企業による受託開発の場合は、発注者がPlusかProかEnterprise契約を交わす必要があります。
+営利企業の事業用（社内業務用を含む）ソフトウェアを委託先企業が受託開発する場合は、開発に携わる開発者全員が有料ライセンスでカバーされている必要があります。
+
+受託側の組織がライセンスを持つ方法のほか、発注側の組織ライセンスのシートを受託者に割り当てる方法もあります（[Schedule 16](https://avaloniaui.net/legal/16) では契約者も Named User にできます）。
 
 Plus・Pro・Enterprise のどの機能レベルが必要なのかは、その開発規模と開発内容によって異なります。
 
@@ -480,7 +614,7 @@ WPF を選択すべきか、Avalonia UI を選択すべきかの判断基準は�
 
 コンポーネントにWPFに依存したサードパーティ製品を使用したい場合は、WPFを選択することになります。（[InputManPlus for WPF](https://developer.mescius.jp/inputmanplus-wpf) など）
 
-WPFは無料ですが、Avaloniaは有料（例えば 50 人規模の開発組織で Pro Organisation だと年 5 万 2,500 ドル＝約 800 万円になります）なので、コスト面を考えたときは、WPF一択になるかも知れません。
+WPFは無料ですが、Avaloniaは有料（例えば 50 人規模の開発組織で Pro Organisation だと年 5 万 2,500 ドル＝約 840 万円になります）なので、コスト面を考えたときは、WPF一択になるかも知れません。
 
 比較的、コスト負担の軽い個人開発者には、Avaloniaの方が魅力的になる可能性もあります。
 
