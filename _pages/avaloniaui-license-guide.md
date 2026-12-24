@@ -4,7 +4,7 @@ layout: single
 classes: wide
 permalink: /avaloniaui-license-guide/
 author_profile: true
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 <div class="notice--info" markdown="1">
@@ -18,12 +18,14 @@ last_modified_at: 2026-12-20
 - 2026年12月10日の規定再編（Schedule 9 / 10 の統合、Schedule 15〜17 の新設）
 - 開発支援ツールの版の呼び名を、公式サイトに合わせて Community edition / Plus edition に変更
 
+**追記（2026年12月24日）**：Charts MCP を加え、テレメトリの説明を補いました。AI エージェントと Enterprise に関する解説記事へのリンクを加え、Enterprise の説明の一部を改めました。
+
 旧版：2026年5月時点の情報（最終更新 2026年5月9日）
 </div>
 
 ## Avalonia UI 概要
 
-この記事のライセンス規定の内容は、2026年12月時点の情報を元に書かれています。ライセンス規定は変更されることがありますので、ご注意ください。（最終更新日：2026年12月20日）
+この記事のライセンス規定の内容は、2026年12月時点の情報を元に書かれています。ライセンス規定は変更されることがありますので、ご注意ください。（最終更新日：2026年12月24日）
 
 この記事は個人ブログによる非公式の解説です。契約の判断は、必ず公式の [法務ページ](https://avaloniaui.net/legal) と [価格ページ](https://avaloniaui.net/pricing) で確認してください。
 
@@ -127,6 +129,10 @@ Avalonia Components（Pro 以上の有料プランで利用できる premium UI 
 
 AI 関連のツールとしては、Plus 以上で使える **DevTools MCP**・**Parcel MCP**（手元のマシンで動作する MCP サーバー）と、Avalonia 社が運営する無料の **Build MCP** があります。Build MCP は、AI エージェントが Avalonia のドキュメントを参照するための MCP サーバーで、DevTools MCP・Parcel MCP とは別物です。
 
+このほか、Pro 以上では、チャートのプレビューとコードを生成する **Charts MCP** も使えます（公式ドキュメントによる。価格ページの比較表には載っていません）。
+
+AI エージェントを使って開発するときのライセンス上の注意点は、[Avalonia のライセンスと AI エージェント](/avaloniaui-ai-agent-license/) で解説しています。
+
 ### 1-3. 開発ライセンス契約の種類
 
 ライセンス規定は、Avalonia法的文書センター([avaloniaui.net/legal](https://avaloniaui.net/legal/))に掲載されています。
@@ -219,7 +225,7 @@ Avalonia の **開発支援ツール**(Visual Studio 拡張・DevTools・Parcel)
 
 また、使い続けるにはインターネット接続が必要です（定期的な確認があります）。
 
-有料プランでは、テレメトリを調整できます（価格ページの FAQ による）。
+有料プランでは、使用状況テレメトリを調整できます（[FAQ ページ](https://avaloniaui.net/FAQ) による）。但し、ライセンスの確認に関わるデータの収集は、有料プランでも原則として無効化できません（[Avalonia UI Telemetry](https://avaloniaui.net/legal/telemetry) §6.1）。
 
 注意が必要なのは、組織の機材での利用、組織のプロジェクトでの利用、組織ドメインのメールアドレスでの利用などが、組織のための利用とみなされる点です。これを覆すには、明白で説得力のある証拠が必要とされています。
 
@@ -235,7 +241,7 @@ Avaloniaから提供されているソフトウェアとツールを、**有料�
 
 **商用利用も許されます**。
 
-開発者用のAvaloniaユーザーアカウントを作成して、Plus版の登録をすると、この Plus 版の契約を選択できます。使用状況テレメトリは既定でオンですが、有料プランでは調整できます（価格ページの FAQ による）。
+開発者用のAvaloniaユーザーアカウントを作成して、Plus版の登録をすると、この Plus 版の契約を選択できます。使用状況テレメトリは既定でオンですが、有料プランでは調整できます（ライセンスの確認に関わるデータを除きます。(2) を参照）。
 
 有料契約で、価格は個人（Individual）が年135ドル（約21,600円）、組織（Organisation）が1シートあたり年345ドル（約55,200円）のサブスクリプション契約となります（1ドル＝160円換算）。月額プランは廃止され、年払いのみです。
 
@@ -257,13 +263,13 @@ Avaloniaから提供されているソフトウェアとツールを、**有料�
 
 **商用利用も許されます**。
 
-開発者用のAvaloniaユーザーアカウントを作成して、Pro版の登録をすると、この Pro 版の契約を選択できます。使用状況テレメトリは、Plus と同じく有料プランとして調整できます。
+開発者用のAvaloniaユーザーアカウントを作成して、Pro版の登録をすると、この Pro 版の契約を選択できます。使用状況テレメトリは、Plus と同じ範囲で調整できます。
 
 有料契約で、価格は個人（Individual）が年405ドル（約64,800円）、組織（Organisation）が1シートあたり年1,050ドル（約168,000円）のサブスクリプション契約となります。Plus と同じく、年払いのみです。
 
 使用できる開発支援ツールは Plus edition になり、プレミアム UI コンポーネントが利用できるようになります。
 
-使用できる開発支援ツール製品は、Plus で使えるもの（各 Plus edition・Hot Reload・DevTools MCP・Parcel MCP）の全てと、以下の**UI コンポーネント**です。
+使用できる開発支援ツール製品は、Plus で使えるもの（各 Plus edition・Hot Reload・DevTools MCP・Parcel MCP）の全てと、**Charts MCP**、以下の**UI コンポーネント**です。
 
 - MediaPlayer(動画・音声プレイヤー)
 
@@ -309,7 +315,7 @@ Enterpriseが提供するサービスは、Proが提供するサービスに加�
 
 •    **3. プライベート issue tracker:** 公開 GitHub ではなく、専用のプライベートチケットシステムで質問・報告。秘匿情報も扱える。
 
-•    **4. Slack Connect 連携:** 自社 Slack ワークスペースから Avalonia エンジニアと直接コミュニケーション。チケット起票よりも即応的。
+•    **4. Slack Connect 連携:** 自社 Slack ワークスペースから Avalonia エンジニアと直接コミュニケーション。公式サイトでは、気軽な質問用と説明されている（応答時間の目標は、チケットでの問い合わせが対象）。
 
 •    **5. LTS（長期サポート）版:** LTS 版ごとに5年間のセキュリティ修正（条件あり）。
 
@@ -317,7 +323,7 @@ Enterpriseが提供するサービスは、Proが提供するサービスに加�
 
 •    **7. 知的財産補償:** 商用ツール・コントロールの知的財産補償（上限あり、条件あり）。
 
-いずれも条件が定められているので、詳しくは公式の規定を参照してください。
+いずれも条件が定められています。詳しい内容は、[Avalonia Enterprise のライセンスを解説します](/avaloniaui-enterprise-license/) で解説しています。公式の規定は以下になります。
 
 [Schedule 11: Avalonia Enterprise Licence](https://avaloniaui.net/legal/11)
 
@@ -325,9 +331,9 @@ Enterprise 契約を必要とする組織像は、
 
 「本番障害時に Avalonia 内部を理解するエンジニアと直接話したい」
 
-「規制業界(金融、医療、政府系)でソースコード保有や監査要件がある」
+「規制業界(金融、医療、政府系)で、使用する Pro UI コンポーネントのソースコードを社内で確認できるようにしたい」
 
-「10 年以上動かす予定で、自前メンテナンス可能性を担保したい」
+「長期間動かす予定で、同じ版を使い続けながらセキュリティ修正を受けたい」
 
 といった、Avalonia を自社の中核技術として戦略的に採用しており、開発元と深い関係を持ちたい法人向けの契約形態です。
 
@@ -392,7 +398,7 @@ Plus と Pro の規定（Schedule 9 / 10）は個人・組織で共通です。�
 表の料金についての注記です。
 
 - 料金は年額・税別です。2026年12月時点で、個人・組織とも年払いのみです（月額プランは 2026年12月10日に新規申込を終了しました。既存の月額契約は 2027年11月が最後の更新月です）。
-- Enterprise の4シート目以降は、人数帯（4〜10、11〜25、26以上）ごとの単価で、人数が多いほど安くなります。帯ごとの単価は価格ページには載っておらず、Enterprise ページの計算ツールで確認する形です。
+- Enterprise の4シート目以降は、人数帯（4〜10、11〜25、26以上）ごとの単価で、人数が多いほど安くなります。帯ごとの単価は価格ページには載っておらず、Enterprise ページの計算ツールで確認する形です。単価と計算例は、[Avalonia Enterprise のライセンスを解説します](/avaloniaui-enterprise-license/) に載せています。
 - 円換算は 1ドル＝160円です。
 
 旧版（2026年5月時点）の表から大きく変わったのは、月額プランがなくなったことと、Enterprise が1シート単価から3シート込みの基本料金に変わったことです。
@@ -417,13 +423,16 @@ Plus と Pro の規定（Schedule 9 / 10）は個人・組織で共通です。�
 | Parcel                          | —        | Community edition | Plus edition | Plus edition | Plus edition |
 | Hot Reload                      | —        | —             | ✓        | ✓        | ✓              |
 | DevTools MCP / Parcel MCP       | —        | —             | ✓        | ✓        | ✓              |
+| Charts MCP ※2                   | —        | —             | —        | ✓        | ✓              |
 | Pro UI コンポーネント           | —        | —             | —        | ✓        | ✓              |
-| Priority GitHub  Responses      | —        | —             | —        | ※        | ✓              |
+| Priority GitHub  Responses      | —        | —             | —        | ※1       | ✓              |
 | ソースコードアクセス(Pro  含む) | —        | —             | —        | —        | ✓              |
 | 応答時間の目標があるサポート    | —        | —             | —        | —        | ✓              |
 | LTS（5年）                      | —        | —             | —        | —        | ✓              |
 
-※ Priority GitHub Responses（公開 GitHub での優先対応）は、価格ページの比較表では Enterprise だけにチェック印が付いています。一方、Pro の規定（[Schedule 10](https://avaloniaui.net/legal/10)）では、再現手順のあるバグ報告について Pro の顧客をベストエフォートで優先すると定めています（保証はされません）。公式の説明が二重になっているため、Pro の欄は「※」としました。
+※1 Priority GitHub Responses（公開 GitHub での優先対応）は、価格ページの比較表では Enterprise だけにチェック印が付いています。一方、Pro の規定（[Schedule 10](https://avaloniaui.net/legal/10)）では、再現手順のあるバグ報告について Pro の顧客をベストエフォートで優先すると定めています（保証はされません）。公式の説明が二重になっているため、Pro の欄は「※1」としました。
+
+※2 Charts MCP は価格ページの比較表には載っておらず、[公式ドキュメント](https://docs.avaloniaui.net/tools/ai-tools/charts-mcp) の説明に基づきます。
 
 この表から分かるように、Plus と Pro の主な違いは UI コンポーネントの有無です。Enterprise では、さらにソースコードアクセスやサポート、LTS が加わります。
 
@@ -433,10 +442,14 @@ Plus と Pro の規定（Schedule 9 / 10）は個人・組織で共通です。�
 
 - **CI/CD ライセンス（[Schedule 17](https://avaloniaui.net/legal/17)）**：ビルドサーバーや CI/CD パイプラインで有料製品を使うには、顧客ポータルで発行する CI キーが必要になりました。費用は通常サブスクリプションに含まれ、追加料金はかかりません。但し、CI キーは開発者のライセンスの代わりにはならず、開発者は全員ライセンスが必要です。
 - **Build MCP（[Schedule 14](https://avaloniaui.net/legal/14)）**：AI エージェントが Avalonia のドキュメントを参照できる MCP サーバーです。無料で商用にも使えますが、送ったリクエストは Avalonia 社に保存・分析されることがあります。
-- **Enterprise（[Schedule 11](https://avaloniaui.net/legal/11) v2.0）**：LTS、ソースコードを改変した部分の権利、AI エージェントの作業の扱いなどが大きく改定されました。既存の契約者には、2026年12月10日以降の最初の更新から新しい条件が適用されます。
+- **Enterprise（[Schedule 11](https://avaloniaui.net/legal/11) v2.0）**：LTS の条件、契約が終わった後の扱い、AI エージェントの作業の扱いなどが、v1.0（2026年3月26日発効）から大きく変わりました。既存の契約者には、2026年12月10日以降の最初の更新から新しい条件が適用されます。
 - **基本約款（[Master Terms](https://avaloniaui.net/legal/master-agreement) v2.0）**：既存の Accelerate・Plus・Pro・Enterprise の契約者は、2026年12月10日以降の最初の更新時に、新しい規定への同意が必要です。
 
 これらの詳しい内容は、記事が長くなりすぎるので、ここでは扱いません。
+
+CI/CD ライセンスと Build MCP のうち、AI エージェントに関係する部分は、[Avalonia のライセンスと AI エージェント](/avaloniaui-ai-agent-license/) で解説しています。
+
+Enterprise については、[Avalonia Enterprise のライセンスを解説します](/avaloniaui-enterprise-license/) で解説しています。
 
 ## 2. 商用利用の定義
 

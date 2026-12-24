@@ -32,4 +32,8 @@ author_profile: true
 
 ## ライセンスとコスト
 
-[Avalonia UI のライセンス規定を解説します](/avaloniaui-license-guide/)
+[Avalonia UI のライセンス規定を解説します](/avaloniaui-license-guide/) （2026年12月24日、更新）
+
+[Avalonia のライセンスと AI エージェント](/avaloniaui-ai-agent-license/)（2026年12月24日、更新）
+
+[Avalonia Enterprise のライセンスを解説します](/avaloniaui-enterprise-license/)（2026年12月24日、更新）

@@ -50,7 +50,9 @@ feature_row:
 - [EncodingProbe から見た .NET / PowerShell の文字コード環境差](/encoding-across-dotnet-powershell/)
 - [テキスト規格の文字エンコーディング規約（Unicode・CSV・XML・JSON・YAML）](/text-format-encoding-specs/)
 - [CSV・XML・JSON・YAML を扱うときの文字エンコーディング注意事項](/text-format-encoding-notes/)
-- [Avalonia UI のライセンス規定を解説します](/avaloniaui-license-guide/) （2026年12月20日 Update）
+- [Avalonia UI のライセンス規定を解説します](/avaloniaui-license-guide/) （2026年12月24日 更新）
+- [Avalonia のライセンスと AI エージェント](/avaloniaui-ai-agent-license/)（2026年12月24日、更新）
+- [Avalonia Enterprise のライセンスを解説します](/avaloniaui-enterprise-license/)（2026年12月24日、更新）
 
 [Guides 一覧を見る &raquo;](/guides/){: .btn .btn--light-outline}
 
