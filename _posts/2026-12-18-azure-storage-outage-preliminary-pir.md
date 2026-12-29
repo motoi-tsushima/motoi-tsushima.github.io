@@ -1,6 +1,7 @@
 ---
 title: "Azure Storage 大規模障害（2026年12月14日）の原因と復旧の経緯——暫定事後レビュー（PIR）を読む"
 date: 2026-12-18 10:50:00 +0900
+last_modified_at: 2026-12-29T18:00:00+09:00
 categories:
   - クラウド
   - 障害情報
@@ -9,6 +10,10 @@ tags:
   - Azure Storage
   - 障害情報
 ---
+
+**【追記：12月29日】** 最終版（Final PIR）が公開されました。暫定版からの変更点は、次の記事で整理しています。  
+[Azure Storage 大規模障害（2026年12月14日）の最終事後レビュー（Final PIR）を読む——暫定版から何が変わったか](/クラウド/障害情報/2026/12/29/azure-storage-outage-final-pir.html)
+{: .notice--info}
 
 この記事は、Microsoft が公開した**暫定版**の事後レビュー（Preliminary PIR）を元にしています。  
 最終版（Final PIR）が公開されたら、変更点をあらためて別記事で整理します。
@@ -253,3 +258,4 @@ Host Agent は、リージョンを問わず各サーバーで共通に動いて
 ### 関連記事
 
 - [Azure Storage 大規模障害（2026年12月14日）の影響範囲を整理する](/クラウド/障害情報/2026/12/14/azure-storage-outage.html)
+- [Azure Storage 大規模障害（2026年12月14日）の最終事後レビュー（Final PIR）を読む——暫定版から何が変わったか](/クラウド/障害情報/2026/12/29/azure-storage-outage-final-pir.html)

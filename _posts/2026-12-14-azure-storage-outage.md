@@ -7,13 +7,22 @@ tags:
   - Azure
   - Azure Storage
   - 障害情報
-last_modified_at: 2026-12-14T19:00:00+09:00
+last_modified_at: 2026-12-29T18:00:00+09:00
 ---
 
 **【追記：12月14日 19時】** この障害は、日本時間12月14日13時30分に復旧しました。  
 復旧までの経緯は、[記事末尾の追記](#update-20261214)をご覧ください。  
 以下の本文は、障害が続いていた13時時点の内容のまま残しています。
 {: .notice--info}
+
+<div class="notice--info" markdown="1">
+
+**【追記：12月29日】** Microsoft の事後レビューで、完全復旧は日本時間12月14日20時55分だったことが分かりました（13時30分は、データの99.9%以上が復旧した時点です）。原因と復旧の経緯、最終報告は次の記事で整理しています。
+
+- [暫定事後レビュー（PIR）を読む](/クラウド/障害情報/2026/12/18/azure-storage-outage-preliminary-pir.html)
+- [最終事後レビュー（Final PIR）を読む](/クラウド/障害情報/2026/12/29/azure-storage-outage-final-pir.html)
+
+</div>
 
 日本時間2026年12月14日午前2時30分ごろから、Microsoft Azure のストレージ基盤で大規模な障害が続いています。  
 原因はストレージ層の管理ソフトの不具合で、そこから仮想マシンやデータベースなど十数のサービスに影響が広がりました。  
@@ -269,3 +278,8 @@ Microsoft は、完全復旧から72時間以内に、暫定の事後レビュ�
 
 - [ServiceTitan のインシデント（servicealert.ai）](https://servicealert.ai/incident/servicetitan/dn92d9yx9c4j)
 - [Snowflake の状況（statusstack）](https://statusstack.com/service/snowflake)
+
+### 関連記事
+
+- [Azure Storage 大規模障害（2026年12月14日）の原因と復旧の経緯——暫定事後レビュー（PIR）を読む](/クラウド/障害情報/2026/12/18/azure-storage-outage-preliminary-pir.html)
+- [Azure Storage 大規模障害（2026年12月14日）の最終事後レビュー（Final PIR）を読む——暫定版から何が変わったか](/クラウド/障害情報/2026/12/29/azure-storage-outage-final-pir.html)
